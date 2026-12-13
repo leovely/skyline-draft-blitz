@@ -4,8 +4,8 @@
 Tap the operative the coach calls, chain picks into a streak, fill five roster slots, and
 put your initials on the booth leaderboard before the shot clock hits zero.
 
-Live build: <https://leovely.github.io/studio-calm/cloud9-booth-game/> (the same files as this
-repository, served from the author's GitHub Pages site)
+Live build: <https://leovely.github.io/skyline-draft-blitz/> (GitHub Pages, served from this
+repository's `main` branch)
 
 Category 3 — Event Mini Game · Cloud9 × JetBrains: Sky's The Limit Hackathon 2026
 

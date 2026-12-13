@@ -37,7 +37,7 @@ window.DraftBlitz = window.DraftBlitz || {};
 
     /* Share card */
     share: {
-      url: 'https://leovely.github.io/studio-calm/cloud9-booth-game/',
+      url: 'https://leovely.github.io/skyline-draft-blitz/',
       hashtag: '#SkylineDraftBlitz'
     },
 
