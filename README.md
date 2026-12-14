@@ -135,3 +135,4 @@ classic scripts rather than ES modules.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
