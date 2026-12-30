@@ -41,12 +41,12 @@ penalty keeps the pressure without ever ending a run early.
 resets the row. This gives a short-horizon goal inside the 30-second round, and it turns the
 share card into a record of what the player drafted rather than a bare number.
 
-**Sound is synthesised, not shipped.** Eleven cues are generated with the Web Audio API
+**Sound is synthesised, not shipped.** Eight cues are generated with the Web Audio API
 (pick blip, streak pitch that rises with the streak, miss buzz, roster arpeggio, final-five
 ticks, end fanfare). No audio files means no licences to clear, no loading, and no silent booth
 when the wifi dies. The mute state persists so a venue that bans noise stays playable.
 
-**Offline by construction.** Six classic scripts, one stylesheet, zero network requests. The
+**Offline by construction.** Nine classic scripts, one stylesheet, zero network requests. The
 folder runs from a USB stick or a static host. For hardware nobody has tested, "no dependencies"
 is a feature, not a shortcut.
 

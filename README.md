@@ -85,7 +85,7 @@ skyline-draft-blitz/        (repository root = the game)
 ├── js/
 │   ├── config.js           every tuning value: round length, scoring, tiers, kiosk
 │   ├── data.js             original roles + 15 operatives + SVG emblems
-│   ├── audio.js            Web Audio synthesiser (11 cues, mute persisted)
+│   ├── audio.js            Web Audio synthesiser (8 cues, mute persisted)
 │   ├── board.js            localStorage leaderboard, ranking, SIM entries
 │   ├── qr.js               QR encoder used by the share card
 │   ├── ui.js               DOM rendering, screens, fx, share card, QR drawing
